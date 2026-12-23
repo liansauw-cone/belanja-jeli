@@ -1,0 +1,23 @@
+BELANJA JELI
+
+PASANG
+1. Ekstrak ZIP ini.
+2. Buat repository baru di GitHub, lalu unggah SEMUA isi folder
+   (index.html, manifest.webmanifest, sw.js, folder fonts, folder icons).
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Buka alamat GitHub Pages-nya, lalu masukkan alamat itu ke pwabuilder.com
+   untuk membuat APK.
+
+CARA PAKAI
+1. Cari: isi nama barang, spesifikasi, dan batas harga, lalu buka toko.
+2. Di halaman toko: pilih semua teks, salin.
+3. Bandingkan > Tempel hasil toko. Ulangi untuk toko lain.
+4. Isi ongkir pada 2-3 kandidat teratas supaya totalnya akurat.
+5. Tekan Pantau untuk mencatat naik turunnya harga.
+
+Setelah aplikasi terpasang di Android, link produk dari Tokopedia atau Shopee
+juga bisa dikirim lewat tombol Bagikan > Belanja Jeli.
+
+BATASAN
+Aplikasi tidak mengambil harga secara otomatis dari toko.
+Harga berasal dari teks yang Anda tempel, jadi cek lagi sebelum membayar.

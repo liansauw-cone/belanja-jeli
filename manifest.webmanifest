@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "Belanja Jeli",
+  "short_name": "Belanja Jeli",
+  "description": "Cari barang spesifik di banyak toko online, bandingkan total harga, dan pilih toko yang tepercaya.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e9edf5",
+  "theme_color": "#17378a",
+  "categories": ["shopping", "utilities"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "icons/layar-hp.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "Pencarian"},
+    {"src": "icons/layar-pc.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "Pencarian di PC"}
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "params": {"title": "title", "text": "text", "url": "url"}
+  }
+}
